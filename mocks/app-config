@@ -1,0 +1,53 @@
+{
+  "appName": "CRM Dashboard",
+  "layout": {
+    "type": "Container",
+    "children": [
+      {
+        "id": "header-1",
+        "type": "Heading",
+        "props": {
+          "text": "User Directory",
+          "level": 1
+        }
+      },
+      {
+        "id": "form-1",
+        "type": "Form",
+        "props": {
+          "action": "/api/users"
+        },
+        "children": [
+          {
+            "id": "input-1",
+            "type": "Input",
+            "props": {
+              "placeholder": "Enter full name",
+              "name": "fullName"
+            }
+          },
+          {
+            "id": "broken-input",
+            "type": "Input",
+            "props": {} 
+          },
+          {
+            "id": "unknown-1",
+            "type": "NonExistentComponent",
+            "props": {
+              "text": "This should fail gracefully"
+            }
+          },
+          {
+            "id": "btn-1",
+            "type": "Button",
+            "props": {
+              "text": "Save User",
+              "variant": "primary"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

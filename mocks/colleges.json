@@ -1,0 +1,34 @@
+[
+  {
+    "id": "c1",
+    "name": "Apex Institute of Technology",
+    "location": "California",
+    "tuition": 48000,
+    "acceptanceRate": 12,
+    "tags": ["Engineering", "Computer Science", "Research"]
+  },
+  {
+    "id": "c2",
+    "name": "Meridian State University",
+    "location": "Texas",
+    "tuition": 22000,
+    "acceptanceRate": 68,
+    "tags": ["Business", "Nursing", "Athletics"]
+  },
+  {
+    "id": "c3",
+    "name": "Oakhaven College",
+    "location": "New York",
+    "tuition": 55000,
+    "acceptanceRate": 24,
+    "tags": ["Liberal Arts", "Law", "Small Classes"]
+  },
+  {
+    "id": "c4",
+    "name": "Zephyr Tech",
+    "location": "California",
+    "tuition": 39000,
+    "acceptanceRate": 45,
+    "tags": ["Computer Science", "Design", "Innovation"]
+  }
+]
